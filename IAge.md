@@ -4,7 +4,7 @@ This is very tricky to handle correctly and be flexible.
 
 A patch that adds PeasIAge and basic support for it in the engine is available in the iage branch.
 
-A patch that builds on the previous adds support for plugins with "Interface"s to the engine.
+A patch that builds on the previous adds support for plugins with "Interface"s to the engine is available in the iage-with-interfaces branch.
 
 <br/><br/>
 
