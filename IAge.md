@@ -3,6 +3,7 @@ This is very tricky to handle correctly and be flexible.
 <br/>
 
 A patch that adds PeasIAge and basic support for it in the engine is available in the iage branch.
+A patch that builds on the previous add support for plugins with "Interface"s to the engine.
 
 <br/><br/>
 
@@ -13,13 +14,14 @@ Instead of just having an associated number be an IAge we could instead have it 
 ```c
 typedef struct _PeasIAge PeasIAge;
 
-PeasIAge *peas_iage_new_with_maximum (const gchar *version);
-PeasIAge *peas_iage_new_with_minimum (const gchar *version);
-PeasIAge *peas_iage_new_with_allowed (const gchar *version,
+PeasIAge *peas_iage_new_with_maximum (gint      version);
+PeasIAge *peas_iage_new_with_minimum (gint      version);
+PeasIAge *peas_iage_new_with_allowed (gint      n_versions,
+                                      gint      version,
                                       ...);
 
-gboolean  peas_iage_check            (PeasIAge    *iage,
-                                      const gchar *version);
+gboolean  peas_iage_check            (PeasIAge *iage,
+                                      gint      version);
 ```
 
 ### Support Plugins that are not application plugins but general plugins, i.e. libpeas plugins
@@ -42,9 +44,9 @@ IAge=2
 
 With the PeasEngine API of:
 ```c
-void peas_engine_set_interface_age         (PeasEngine  *engine,
-                                            const gchar *interface,
-                                            PeasIage    *iage);
-void peas_engine_set_default_age_interface (PeasEngine  *engine,
-                                            const gchar *interface);
+void peas_engine_set_iage         (PeasEngine  *engine,
+                                   const gchar *interface,
+                                   PeasIAge    *iage);
+void peas_engine_set_default_iage (PeasEngine  *engine,
+                                   PeasIAge    *iage);
 ```
