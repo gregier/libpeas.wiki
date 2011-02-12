@@ -18,7 +18,7 @@
   - ["Use objects instead of array copies in Seed loader"](https://bugzilla.gnome.org/show_bug.cgi?id=626216)
   - [[IAge]] - this is very tricky (PATCH)
   - Support for plugins that are meant to be used by other plugins, i.e. libpeas plugins, for some information see [[IAge]]
-  - Support for plugins that should not be shown in the manager and builtin plugins need to be shown
+  - Support for plugins that should not be shown in the manager and builtin plugins need to be shown (PATCH)
   - [[Interpreter and Console]] (requires libpeas plugins)
   - Allow plugins to depend on plugins of a specific version
   - Revamp the plugin manager
