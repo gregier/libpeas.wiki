@@ -7,9 +7,9 @@ Instead of just having an associated number be an IAge we could instead have it 
 ```c
 typedef struct _PeasIAge PeasIAge;
 
+PeasIAge *peas_iage_new_with_maximum (const gchar *version);
 PeasIAge *peas_iage_new_with_minimum (const gchar *version);
-PeasIAge *peas_iage_new_with_allowed (guint        n_versions,
-                                      const gchar *version,
+PeasIAge *peas_iage_new_with_allowed (const gchar *version,
                                       ...);
 
 gboolean  peas_iage_check            (PeasIAge    *iage,
@@ -17,18 +17,18 @@ gboolean  peas_iage_check            (PeasIAge    *iage,
 ```
 
 ### Support Plugins that are not application plugins but general plugins, i.e. libpeas plugins
-Give plugins an associated "parent" which is associated the IAge info and if a plugin is missing the "parent" that it would be the default parent (the application).
+Give plugins an "Interface" which is associated with the IAge info and if a plugin does not specify an "Interface" that it would be the default "Interface" (the application).
 For example:
 
 ```ini
-# This is a libpeas plugin
+# This is a plugin with the "libpeas" "Interface"
 [[Plugin]]
 IAge=1
-Parent=libpeas
+Interface=libpeas
 ...
 ```
 ```ini
-# This is a plugin with the default "parent"
+# This is a plugin with the default "Interface"
 [[Plugin]]
 IAge=2
 ...
@@ -36,9 +36,9 @@ IAge=2
 
 With the PeasEngine API of:
 ```c
-void peas_engine_set_parent_iage         (PeasEngine  *engine,
-                                          const gchar *parent,
-                                          PeasIage    *iage);
-void peas_engine_set_default_iage_parent (PeasEngine  *engine,
-                                          const gchar *parent);
+void peas_engine_set_interface_age         (PeasEngine  *engine,
+                                            const gchar *interface,
+                                            PeasIage    *iage);
+void peas_engine_set_default_age_interface (PeasEngine  *engine,
+                                            const gchar *interface);
 ```
