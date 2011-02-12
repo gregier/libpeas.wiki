@@ -12,6 +12,7 @@
   - Add dialog to warn user that plugin is depended on when unloading (PATCH)
   - Add Vala plugin to the demo?
   - ["Python module loader overrides/blocks application signal handlers"](https://bugzilla.gnome.org/show_bug.cgi?id=628698)
+  - [[Replace peas_plugin_info_get_keys()]]?
 
 # Future:
   - ["Use objects instead of array copies in Seed loader"](https://bugzilla.gnome.org/show_bug.cgi?id=626216)
