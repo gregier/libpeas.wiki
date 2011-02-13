@@ -51,3 +51,12 @@ void peas_engine_set_iage         (PeasEngine  *engine,
 void peas_engine_set_default_iage (PeasEngine  *engine,
                                    PeasIAge    *iage);
 ```
+
+<br/><br/>
+
+```ini
+# Another and I think better idea
+[[Plugin]]
+IAges=$interface_name=$iage;$interface_name = $iage;...
+...
+```
