@@ -4,7 +4,9 @@ This is very tricky to handle correctly and be flexible.
 
 A patch that adds PeasIAge and basic support for it in the engine is available in the iage branch.
 
-A patch that builds on the previous adds support for plugins with "Interface"s to the engine is available in the iage-with-interfaces branch.
+A patch that builds on the previous adds support for plugins with a non-default Interface to the engine is available in the iage-with-interface branch.
+
+A patch that builds on the previous adds support for plugins with multiple Interfaces to the engine is available in the iage-with-interfaces branch.
 
 <br/><br/>
 
@@ -26,18 +28,18 @@ gboolean  peas_iage_check            (PeasIAge *iage,
 ```
 
 ### Support Plugins that are not application plugins but general plugins, i.e. libpeas plugins
-Give plugins an "Interface" which is associated with the IAge info and if a plugin does not specify an "Interface" that it would be the default "Interface" (the application).
+Give plugins an Interface which is associated with the IAge info and if a plugin does not specify an Interface that it would be the default Interface (the application).
 For example:
 
 ```ini
-# This is a plugin with the "libpeas" "Interface"
+# This is a plugin with the "libpeas" Interface
 [[Plugin]]
 IAge=1
 Interface=libpeas
 ...
 ```
 ```ini
-# This is a plugin with the default "Interface"
+# This is a plugin with the default Interface
 [[Plugin]]
 IAge=2
 ...
@@ -50,13 +52,20 @@ void peas_engine_set_iage         (PeasEngine  *engine,
                                    PeasIAge    *iage);
 void peas_engine_set_default_iage (PeasEngine  *engine,
                                    PeasIAge    *iage);
+
+# Or instead of peas_enigne_set_default_iage() just have
+# peas_engine_set_iage(engine, NULL, iage) set the default
 ```
 
 <br/><br/>
 
+Another and I think better idea would be to allow multiple non-default Interfaces:
+
 ```ini
-# Another and I think better idea
+# This is a plugins with multiple non-default Interfaces
 [[Plugin]]
 IAges=$interface_name=$iage;$interface_name = $iage;...
 ...
 ```
+
+This could also be expanded to use PeasPluginDependency in the dep-plugins branch which would add support for =, ==, !=, >, <, >=, <= and would allow iages to be PeasPluginVersions which have a major, minor and micro number.
