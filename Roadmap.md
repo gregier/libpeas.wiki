@@ -10,7 +10,7 @@
   - Lazy load plugin loaders (DONE)
   - Drop peas_plugin_info_get_keys() (DONE)
   - Possibly the [[GJS Plugin Loader]] (PATCH)
-  - Add dialog to warn user that plugin is depended on when unloading (PATCH disable-dialog)
+  - Add dialog to warn user that plugin is depended on when unloading (READY disable-dialog)
   - Add Vala plugin to the demo?
   - ["Python module loader overrides/blocks application signal handlers"](https://bugzilla.gnome.org/show_bug.cgi?id=628698)
 
