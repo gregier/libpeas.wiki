@@ -17,13 +17,13 @@
   - ["Python module loader overrides/blocks application signal handlers"](https://bugzilla.gnome.org/show_bug.cgi?id=628698)
 
 # 1.1:
-  - [[GJS Plugin Loader]] (PATCH)
+  - [[GJS Plugin Loader]] (DONE)
+  - ["Use objects instead of array copies in Seed loader"](DONE)
   - Import the C plugin loader into libpeas (PATCH import-c-loader(2))
   - Allow plugins to depend on plugins of a specific version (PATCH)
   - [[IAge]] - this is very tricky (PATCH)
 
 # Future:
   - [[Interpreter and Console]]
-  - ["Use objects instead of array copies in Seed loader"](https://bugzilla.gnome.org/show_bug.cgi?id=626216)
   - Revamp the plugin manager
   - Mx version of libpeas-gtk
