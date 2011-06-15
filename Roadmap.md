@@ -13,10 +13,9 @@
   - Add Vala plugin to the demo? (DONE)
   - Support for plugins that should not be shown in the manager and builtin plugins need to be shown (DONE)
   - Valgrind suppression file for tests (DONE)
-  - Fix Seed to past tests (PATCH)
-  - ["Python module loader overrides/blocks application signal handlers"](https://bugzilla.gnome.org/show_bug.cgi?id=628698)
+  - Fix Seed to past tests (DONE)
 
-# 1.1:
+# 1.2:
   - [[GJS Plugin Loader]] (DONE)
   - ["Use objects instead of array copies in Seed loader"](DONE)
   - Import the C plugin loader into libpeas (PATCH import-c-loader(2))
@@ -27,3 +26,4 @@
   - [[Interpreter and Console]]
   - Revamp the plugin manager
   - Mx version of libpeas-gtk
+  - ["Python module loader overrides/blocks application signal handlers"](https://bugzilla.gnome.org/show_bug.cgi?id=628698)
