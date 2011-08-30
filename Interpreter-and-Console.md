@@ -3,6 +3,7 @@
 
 ### Python Interpreter:
   - [[http://svn.python.org/projects/python/trunk/Modules/main.c]]
+  - [[http://svn.python.org/projects/python/trunk/Python/pythonrun.c]]
   - Set _ as the result (python's interpreter does this) (DONE)
   - Has a few FIXMEs
 
