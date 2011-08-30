@@ -1,5 +1,5 @@
 ### PeasInterpreter:
-  - Namespace support, i.e. giving the interpreter a gedit window
+  - Namespace support, i.e. giving the interpreter a gedit window (DONE)
 
 ### Python Interpreter:
   - Set _ as the result (python's interpreter does this) (DONE)
@@ -11,5 +11,5 @@
   - GJS, see [[http://git.gnome.org/browse/gjs/tree/modules/console.c]]
 
 ### PeasGtkConsole:
-  - Smart Home and End
-  - Show message about interpreter's namespace, maybe a custom message?
+  - Smart Home and End (DONE smart-home-before)
+  - Show message about interpreter's namespace, maybe a custom message? (DONE)
