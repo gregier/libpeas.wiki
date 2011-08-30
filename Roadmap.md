@@ -6,9 +6,9 @@ This is my **personal** roadmap for libpeas.
     - ["Use objects instead of array copies in Seed loader"](https://bugzilla.gnome.org/show_bug.cgi?id=626216)
 
   * Patch Ready:
-    - Import the C plugin loader into libpeas (import-c-loader{,2})
-    - Allow plugins to depend on plugins of a specific version
-    - [[IAge]] or something similar
+    - Import the C plugin loader into libpeas (import-c-loader)
+    - Allow plugins to depend on plugins of a specific version (dep-version)
+    - Replacement for IAge (dep-version)
 
 
 # Future:
