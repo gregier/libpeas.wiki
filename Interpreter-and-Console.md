@@ -2,15 +2,17 @@
   - Namespace support, i.e. giving the interpreter a gedit window (DONE)
 
 ### Python Interpreter:
-  - See [[http://svn.python.org/projects/python/trunk/Modules/main.c]]
+  - [[http://svn.python.org/projects/python/trunk/Modules/main.c]]
   - Set _ as the result (python's interpreter does this) (DONE)
+  - Has a few FIXMEs
 
-### Seed and GJS Interpreters:
-  Need to be implemented.
+### Seed Interpreter: (Unimplemented)
+  * [[http://git.gnome.org/browse/seed/tree/extensions/repl.js]]
 
-  - Seed, see [[http://git.gnome.org/browse/seed/tree/src/main.c]]
-  - GJS, see [[http://git.gnome.org/browse/gjs/tree/modules/console.c]]
+### GJS Interpreter: (Unimplemented)
+  * GJS, see [[http://git.gnome.org/browse/gjs/tree/modules/console.c]]
 
 ### PeasGtkConsole:
   - Smart Home and End (DONE smart-home-before)
   - Show message about interpreter's namespace, maybe a custom message? (DONE)
+  - Add more comments
