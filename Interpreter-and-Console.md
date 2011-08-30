@@ -2,6 +2,7 @@
   - Namespace support, i.e. giving the interpreter a gedit window (DONE)
 
 ### Python Interpreter:
+  - See [[http://svn.python.org/projects/python/trunk/Modules/main.c]]
   - Set _ as the result (python's interpreter does this) (DONE)
 
 ### Seed and GJS Interpreters:
