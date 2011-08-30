@@ -2,7 +2,7 @@ This is my **personal** roadmap for libpeas.
 
 # 1.2:
   * Commited:
-    - [[GJS Plugin Loader]]
+    - GJS Plugin Loader
     - ["Use objects instead of array copies in Seed loader"](https://bugzilla.gnome.org/show_bug.cgi?id=626216)
 
   * Patch Ready:
