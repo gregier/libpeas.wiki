@@ -12,9 +12,9 @@ This is my **personal** roadmap for libpeas.
 
 
 # Future:
-  - [[Plugin Store]] - My GSoC Project
-  - [[Interpreter and Console]]
-  - Revamp the plugin manager
+  - [[Plugin Store]] - My GSoC Project (plugin-store store-xml)
+  - [[Interpreter and Console]] (console)
+  - Revamp the plugin manager (pm-about-in-window)
   - Mx/Clutter version of libpeas-gtk
 
 
