@@ -1,14 +1,13 @@
 This is my **personal** roadmap for libpeas.
 
-# 1.2:
+# 1.4:
   * Commited:
-    - GJS Plugin Loader
-    - ["Use objects instead of array copies in Seed loader"](https://bugzilla.gnome.org/show_bug.cgi?id=626216)
 
   * Patch Ready:
     - Import the C plugin loader into libpeas (import-c-loader)
     - Allow plugins to depend on plugins of a specific version (dep-version)
     - Replacement for IAge (dep-version)
+    - Implement multiple interfaces (multi-iface)
 
 
 # Future:
@@ -19,7 +18,11 @@ This is my **personal** roadmap for libpeas.
 
 
 # Old
-  * 1.0: (All Commited)
+  * 1.2:
+    - GJS Plugin Loader
+    - ["Use objects instead of array copies in Seed loader"](https://bugzilla.gnome.org/show_bug.cgi?id=626216)
+
+  * 1.0:
     - Add padding to classes for ABI
     - Explicit loader enabling
     - GError for loading plugin failures
