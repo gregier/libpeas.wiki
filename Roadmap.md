@@ -2,12 +2,12 @@ This is my **personal** roadmap for libpeas.
 
 # 1.4:
   * Commited:
+    - Implement multiple interfaces
 
   * Patch Ready:
     - Import the C plugin loader into libpeas (import-c-loader)
     - Allow plugins to depend on plugins of a specific version (dep-version)
     - Replacement for IAge (dep-version)
-    - Implement multiple interfaces (multi-iface)
 
 
 # Future:
