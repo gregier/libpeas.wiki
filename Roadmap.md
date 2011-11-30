@@ -8,6 +8,7 @@ This is my **personal** roadmap for libpeas.
     - Import the C plugin loader into libpeas (import-c-loader)
     - Allow plugins to depend on plugins of a specific version (dep-version)
     - Replacement for IAge (dep-version)
+    - GSettings API (gsettings)
 
 
 # Future:
