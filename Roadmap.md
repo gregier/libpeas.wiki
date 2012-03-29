@@ -1,10 +1,7 @@
 This is my **personal** roadmap for libpeas.
 
-# 1.4:
+# 1.6:
   * Commited:
-    - Implement multiple interfaces
-    - GSettings API
-    - Import the C plugin loader into libpeas
 
   * Patch Ready:
     - Allow plugins to depend on plugins of a specific version (dep-version)
@@ -19,6 +16,11 @@ This is my **personal** roadmap for libpeas.
 
 
 # Old
+  * 1.4:
+    - Implement multiple interfaces
+    - GSettings API
+    - Import the C plugin loader into libpeas
+
   * 1.2:
     - GJS Plugin Loader
     - ["Use objects instead of array copies in Seed loader"](https://bugzilla.gnome.org/show_bug.cgi?id=626216)
